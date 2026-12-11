@@ -10,3 +10,5 @@ def count_vowels_and_consonants(text: str) -> dict:
                 result["undosh"] += 1
 
     return result
+
+print(count_vowels_and_consonants("Salom Dunyo!"))
